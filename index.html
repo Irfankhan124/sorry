@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorry Bestie</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Arial Black", Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0b0b;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      background: #111;
+      border: 2px solid #7b2cff;
+      border-radius: 16px;
+      padding: 28px;
+      width: 90%;
+      max-width: 480px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(123, 44, 255, 0.4);
+      animation: fade 1s ease;
+    }
+
+    h1 {
+      color: #9f5cff;
+      font-size: 2.1rem;
+      margin-bottom: 15px;
+      text-shadow: 0 0 8px rgba(159, 92, 255, 0.8);
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 22px;
+      color: #ddd;
+    }
+
+    button {
+      background: #9f5cff;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 12px rgba(159, 92, 255, 0.6);
+    }
+
+    button:hover {
+      background: #7b2cff;
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .emoji {
+      font-size: 2.5rem;
+      margin-top: 10px;
+      animation: float 1.2s infinite;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Hey Bestie 🖤</h1>
+    <p id="text">
+      I know it was just one day…  
+      But not talking to you even for 24 hours felt weird.  
+      I missed you, and I’m sorry 😔
+    </p>
+
+    <button onclick="forgive()">Forgive me?</button>
+
+    <div id="extra" class="hidden">
+      <p>
+        You mean a lot to me,  
+        even one silent day without you feels wrong 🖤
+      </p>
+      <div class="emoji">🥺💜</div>
+    </div>
+  </div>
+
+  <script>
+    function forgive() {
+      document.getElementById("text").innerHTML =
+        "I promise I won’t disappear like that again 😔🖤";
+      document.getElementById("extra").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
+
